@@ -1,0 +1,656 @@
+.pangolin-regular {
+  font-family: "Pangolin", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.roboto{
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+
+.rubik {
+  font-family: "Rubik", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root{
+    --background-body-color: #ffffff;
+    --black: #000000;
+    --black-rgb: 0, 0, 0;
+    --white: #ffffff;
+    --white-rgb: 255, 255, 255;
+    --font: Inter;
+}
+html, body{
+    overflow-x: hidden;
+    width: 100%;
+}
+.header{
+    font-family:"NCAA FSU Noles Glades Bold";
+    width: 100%;
+    background: #ffffff;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.02  );
+}
+.navbar .container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.navbar-nav{
+    margin-left: -90px;
+    display: flex;
+    align-items: center;
+}   
+.logo{
+    margin-left: -200px;
+    width: 192.39px;
+    height: 50.19px;
+    cursor: pointer;
+}
+.nav-link{
+    margin-left: -70px;
+    margin-right: 130px;
+    color: black;
+    font-size: 18px;
+    font-weight: 700;
+    transition: 0.3s;
+    padding: 0;
+}
+.nav-link:hover{
+    color: #124C5F;
+}
+.nav-item button{
+    border: none;
+    width: 140px;
+    height: 49px;
+    font-size: 16px;
+    font-weight: 700;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.service{
+    position: absolute;
+    left: 23%;
+}
+.about{
+    position: absolute;
+    left: 35%;
+}
+.pro{
+    position: absolute;
+    left: 47%;
+}
+.care{
+    position: absolute;
+    left: 59%;
+}
+.contact{
+    position: absolute;
+    left: 71%;
+}
+.signin{
+    position: absolute;
+    top: 26px;
+    left: 77%;
+    background: #124C5F;
+    color: white;
+}
+.register{
+    position: absolute;
+    top: 26px;
+    left: 85%;
+    background: #C7E7E1;
+    color: #124C5F;
+}
+
+.nav-item button:hover{
+    transform: translateY(-4px);
+}
+
+
+.hero{
+    margin-top: 80px;
+    background: #ffffff;
+    position: relative;
+    overflow: hidden;
+    padding: 10px 0;
+    height: 600px;
+}
+.hero h1{
+    font-size: 44px;
+    font-family: "Pangolin", cursive;
+}
+.hero p{
+    font-size: 20px;
+    color: #181817;
+    font-family: "Roboto", sans-serif;
+}
+.explore{
+    width: 198.39px;
+    height: 59.6px;
+    background: #124C5F;
+    color: white;
+    transition: all 0.4s ease;
+    font-family:"NCAA FSU Noles Glades Bold"
+}
+
+.explore:hover{
+    transform: translateY(-4px);
+    background: #124C5F;
+    color: white;
+}
+.explore1{
+    width: 198.39px;
+    height: 59.6px;
+    background: #124C5F;
+    color: white;
+    transition: all 0.4s ease;
+}
+
+.explore1:hover{
+    transform: translateY(-4px);
+    background: #124C5F;
+    color: white;
+}
+.bbg{
+    position: absolute;
+    width: 1930px;
+    height: 600px;
+    z-index: 1;
+    opacity: 1;
+}
+.hero-left{
+    z-index: 2;
+    margin-top: -25%;
+}
+.hero-right{
+    height: 700px;
+    position: relative;
+}
+.right{
+    width: 570px;
+    height: 580px;
+    position: absolute;
+    right: 20px;
+    top: 10px;
+}
+.dBg{
+    position: absolute;
+    width: 120%;
+    height: 130%;
+    object-fit: contain;
+    margin-top: -20%;
+    z-index: 1;
+    left: 30%;
+}
+
+.service-class{
+    top: 200px;
+}
+.service-class h2{
+    font-family: "Pangolin", cursive;
+    font-size: 28px;
+}
+.border-3{
+    color: #3A8DA8;
+    font-weight: 500;
+    margin-top: -5px;
+}
+.cd1, .cd2, .cd3, .cd4, .cd5{
+    margin-right: 80px;
+    height: 190px;
+    width: 180px;
+    margin-top: 25px;
+    border-color: #98F2E1;
+    border-radius: 15px;
+    box-shadow: 0 0 5px rgba(152, 242, 225, 0.4);
+    transition: 0.3s ease;
+}
+.card:hover{
+    transform: scale(1.08);
+}
+.card .card1{
+    margin-top: 30%;
+    margin-left: 30%;
+    width: 70px;
+    height: 70px;
+}
+.card-text{
+    font-family: "Rubik", sans-serif;
+    font-size: 18px;
+    margin-left: 25%;
+    margin-top: 18px;
+    font-weight: 400;
+}
+.card-body{
+    padding: 0;
+}
+
+.card .card2{
+    margin-top: 30%;
+    margin-left: 30%;
+    width: 70px;
+    height: 70px;
+}
+.cd1, .cd3, .cd5{
+    background: linear-gradient(
+        to top,
+        rgba(152, 242, 225, 0.1),
+        white
+    );
+}
+.cd2, .cd4{
+    background: linear-gradient(
+        to bottom,
+        rgba(255, 238, 148, 0.5),
+        white
+    );
+}
+.card .card3{
+    margin-top: 30%;
+    margin-left: 24%;
+    width: 90px;
+    height: 70px;
+}
+.card .card4{
+    margin-top: 35%;
+    margin-left: 35%;
+    width: 60px;
+    height: 60px;
+}
+.card .card5{
+    margin-top: 30%;
+    margin-left: 30%;
+    width: 80px;
+    height: 65px;
+}
+
+
+.paw{
+    width: 100px;
+    height: 75px;
+    margin-left: 85%;
+    margin-top: 30px;
+}
+.blueDg{
+    width: 100%;
+    margin-left: -25%;
+    margin-top: -12%;
+}
+.person{
+    text-align: left;
+    width: 100%;
+    margin-left: -5%;
+    margin-top: -12%;
+}
+.hero-right1{
+    margin-top: -15%;
+    margin-left: -2%;
+}
+.hero-right1 h1{
+    font-family: "Pangolin", cursive;
+}
+.hero-right1 p{
+    font-family: "Roboto", sans-serif;
+    font-size: 22px;
+    color: #4E4C46;
+}
+.product-class h2{
+    font-family: "Pangolin", cursive;
+    font-size: 28px;
+}
+.prod{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.prod h2{
+    font-family: 'Glades';
+    font-weight: 600;
+    margin-right: 7px;
+    font-size: 40px;
+}
+.prod span{
+    margin-top: -4px;
+    margin-left: -51%;
+    font-family: "Pangolin", cursive;
+    font-size: 40px;
+}
+
+.cards1{
+    font-family: "Rubik", sans-serif;
+    width: 370px;
+    height: 300px;
+    margin-top: 90px;
+    margin-right: 90px;
+    margin-left: -50px;
+}
+.cards1 h3{
+    margin-top: 10px;
+    margin-left: 15%;
+    font-size: 28px;
+    font-weight: 400;
+}
+.cards1 p{
+    color: #979697;
+    font-size: 21px;
+    margin-left: 15%;
+    margin-top: -10px;
+    line-height: 25px;
+    letter-spacing: 1px;
+}
+
+.cards1 .card-body button{
+    border: 2px solid black;
+    width: 187px;
+    height: 52px;
+    font-size: 22px;
+    font-weight: 500;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-left: 15%;
+}
+.buy{
+    width: 198.39px;
+    height: 59.6px;
+    color: #124C5F;
+    transition: all 0.4s ease;
+}
+.buy:hover{
+    transform: translateY(-4px);
+    background-color: #124C5F;
+    color: white    ;
+}
+.cards2{
+    font-family: "Rubik", sans-serif;
+    width: 370px;
+    height: 300px;
+    margin-top: 90px;
+    margin-right: 90px;
+}
+.cards2 h3{
+    margin-top: 10px;
+    margin-left: 15%;
+    font-size: 28px;
+    font-weight: 400;
+}
+.cards2 p{
+    color: #979697;
+    font-size: 21px;
+    margin-left: 15%;
+    margin-top: -10px;
+    line-height: 25px;
+    letter-spacing: 1px;
+}
+
+.cards2 .card-body button{
+    border: 2px solid black;
+    width: 187px;
+    height: 52px;
+    font-size: 22px;
+    font-weight: 500;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-left: 15%;
+}
+
+
+.cards3{
+    font-family: "Rubik", sans-serif;
+    width: 370px;
+    height: 300px;
+    margin-top: 90px;
+}
+.cards3 h3{
+    margin-top: 10px;
+    margin-left: 15%;
+    font-size: 28px;
+    font-weight: 400;
+}
+.cards3 p{
+    color: #979697;
+    font-size: 21px;
+    margin-left: 15%;
+    margin-top: -10px;
+    line-height: 25px;
+    letter-spacing: 1px;
+}
+
+.cards3 .card-body button{
+    border: 2px solid black;
+    width: 187px;
+    height: 52px;
+    font-size: 22px;
+    font-weight: 500;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-left: 15%;
+}
+.foods{
+    display: flex;
+}
+
+.hero-left2{
+    margin-top: 32%;
+}
+.hero-right2{
+    margin-top: 17%;
+    margin-left: -2%;
+}
+.hero-right2 h1{
+    font-family: "Pangolin", cursive;
+}
+.hero-right2 p{
+    font-family: "Roboto", sans-serif;
+    font-size: 22px;
+    color: #4E4C46;
+}
+.cost-class{
+    padding: 30px;
+    height: 730px;
+    background-color: rgba(255, 241, 166, 0.2);;
+}
+.cost-class h2{
+    font-family: "Pangolin", cursive;
+    font-size: 28px;
+}
+.pets{
+    margin-top: -10%;
+    display: flex;
+    gap: 90px;
+}
+.pets .c1{
+    margin-top: 10%;
+}
+.card-body1{
+    text-align: center;
+    background-color: #124C5F;
+    height: 120px;
+}
+.card-body1 h3{
+    color: #DDCA69;
+    font-size: 28px;
+    font-family: "Rubik", sans-serif;
+}
+.card-body1 p{
+    color: white;
+    font-size: 14px;
+    font-family: "Rubik", sans-serif;
+}
+.ca1{
+    margin-top: -5%;
+}
+.c2{
+    margin-top: 8%;  
+}
+.ca2{
+    margin-top: -7%;
+}
+.c3{
+    margin-top: 5%;
+}
+.border-3{
+    color: #3A8DA8;
+    font-weight: 500;
+    margin-top: -5px;
+}
+.paws{
+    margin-left: 25px;
+    display: flex;
+    gap: 15px;
+    height: 14px;
+}
+.paws span{
+    font-size: 14px;
+    font-family: "Rub   ik", sans-serif;
+    color: white;
+    margin-top: -5px;
+}
+.explore2{
+    margin-top: 7%;
+    margin-left: 40%;
+    width: 198.39px;
+    height: 59.6px;
+    background: #124C5F;
+    color: white;
+    transition: all 0.4s ease;
+}
+.explore2:hover{
+    transform: translateY(-4px);
+    background: #124C5F;
+    color: white;
+}
+.end{
+    padding-top: 1%;
+    background-color: rgba(246, 250, 249,1);
+}
+.end h2{
+    margin-top: 5%;
+    margin-left: 33%;
+    font-family: "Pangolin", cursive;
+    font-size: 34px;
+}
+.em{
+    background-color: white;
+    box-shadow: 0 0 25px rgba(0,0,0,0.1);
+    width: 659px;
+    height: 100px;
+    margin-left: 32%;
+    margin-top: 3%;
+    position: relative;
+}
+.em input{
+    position: absolute;
+    margin-top: 5%;
+    margin-left: 10px;
+    border: none;
+    width: 250px;
+}
+.em img{
+    margin-top: 2.9%;
+    margin-left: 5%;
+}
+.explore3{
+    margin-top: 2.3%;
+    margin-left: 55%;
+    width: 198.39px;
+    height: 59.6px;
+    background: #124C5F;
+    color: white;
+    transition: all 0.4s ease;
+}
+.i1{
+    margin-right: 20px;
+}
+.explore3:hover{
+    transform: translateY(-4px);
+    background: #124C5F;
+    color: white;
+}
+.con{
+    display: flex;
+    height: 300px;
+}
+.con h4{
+    font-size: 14px;
+    font-family: "Rubik", sans-serif;
+
+}
+.con p{
+    font-family: "Roboto", sans-serif;
+    color: #124C5F;
+    font-size: 22px;
+    font-weight: bold;
+}
+.con .add{
+    font-family: "Roboto", sans-serif;
+    color: #757777;
+    font-size: 18px;
+    font-weight: normal;
+}
+.last{
+    display: flex;
+    border-top: 1px solid black;
+    width: 100%;
+    height: 70px;
+}
+.fol{
+    margin-top: 5%;
+    margin-left: 12%;
+}
+.bd{
+    gap: 50px;
+    margin-top: 5%;
+    display: flex;
+}
+.sym{
+    margin-top: 20px;
+    margin-left: 15%;
+}
+.faq{
+    margin-top: 1.4%;
+}
+.faq ul{
+    list-style: none;
+    display: flex;
+    gap: 60px;
+}
+.faq ul li a{
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+    font-family: "Pangolin", cursive;
+
+}
+/* Extra small devices */
+@media (max-width: 575px) { }
+
+/* Small devices */
+@media (min-width: 576px) and (max-width: 767px) { }
+
+/* Medium devices */
+@media (min-width: 768px) and (max-width: 991px) { }
+
+/* Large devices */
+@media (min-width: 992px) and (max-width: 1199px) { }
+
+/* Extra large devices */
+@media (min-width: 1200px) and (max-width: 1399px) { }
+
+/* XXL devices */
+@media (min-width: 1400px) { }
